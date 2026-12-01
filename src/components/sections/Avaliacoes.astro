@@ -1,5 +1,6 @@
 ---
 import { Image } from "astro:assets";
+import { Icon } from "astro-icon/components";
 import ambienteConferencia from "../../assets/images/ambiente_conferencia_webp.webp";
 import ambienteFachada from "../../assets/images/ambiente_fachada_webp.webp";
 import ambienteLounge from "../../assets/images/ambiente_lounge_webp.webp";
@@ -39,23 +40,24 @@ const ambientes = [
   },
 ];
 
+// As mais recentes do Google, trocadas à mão de tempos em tempos (combinado com o Renato em 30/11/2026).
 const depoimentos = [
   {
     texto:
-      "Espaço perfeito para trabalhar em paz. Internet muito rápida e confiável, móveis confortáveis e adequados, localização ideal. O café expresso e água são cortesia, e Renato fará tudo o que puder para ajudar. Certamente voltarei quando precisar.",
-    nome: "Andre Embersics",
+      "Espaço muito bem organizado e limpo, excelente desde o primeiro contato até o momento final de trabalho, super recomendo!",
+    nome: "Rafael Chiaradia",
   },
   {
-    texto:
-      "Tive uma excelente experiência no Edifício Madison Tower. A estrutura é moderna e muito bem localizada, perfeita para reuniões profissionais. Agradecimento especial ao Renato, extremamente atencioso e prestativo. Recomendo muito!",
-    nome: "Diego Brison",
+    texto: "Boa estrutura com horários bem amplos, inclusive no final de semana! Gostei!",
+    nome: "Fernando Moraes",
   },
   {
-    texto:
-      "Supera agilidade, pedi uma agenda de última hora e o pessoal foi super solícito em preparar e deixar tudo ajustado para nossa agenda. O suporte foi super atencioso no processo. Recomendo.",
-    nome: "Carlos Arruda",
+    texto: "Ótimo atendimento desde a primeira vez que utilizei, agora sou cliente fixo!",
+    nome: "Fernando Santos Lira",
   },
 ];
+
+const PERFIL_GOOGLE = "https://g.page/r/CWo0mhE9A-dpEAE/";
 ---
 
 <section class="bg-surface">
@@ -97,10 +99,36 @@ const depoimentos = [
           <span class="label-tag mb-5 text-white/70 before:bg-primary" data-animate>Avaliações Google</span>
           <h3 class="font-serif text-display-md text-white" data-animate>Quem já usou, aprovou</h3>
         </div>
-        <div class="text-left lg:text-right" data-animate>
-          <p class="font-serif text-[1.18rem] leading-none text-white">5 estrelas</p>
-          <p class="mt-1 text-[0.78rem] font-medium uppercase tracking-[0.14em] text-white/55">Avaliações no Google</p>
-        </div>
+        <a
+          href={PERFIL_GOOGLE}
+          target="_blank"
+          rel="noopener noreferrer"
+          id="btn-perfil-google"
+          data-tracking="click-perfil-google"
+          aria-label="Nota 5,0 no Google: ver todas as avaliações (abre em nova aba)"
+          class="group inline-flex items-center gap-4 self-start border border-white/18 bg-white/8 px-5 py-4 transition-colors hover:bg-white/14 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white lg:self-auto"
+          data-animate
+        >
+          <svg viewBox="0 0 24 24" class="h-8 w-8 shrink-0 text-white" fill="currentColor" aria-hidden="true">
+            <path d="M21.35 11.1h-9.17v2.98h5.27c-.23 1.4-1.63 4.1-5.27 4.1-3.17 0-5.76-2.63-5.76-5.88s2.59-5.88 5.76-5.88c1.8 0 3.01.77 3.7 1.43l2.52-2.43C16.78 3.9 14.68 3 12.18 3 7.06 3 2.9 7.16 2.9 12.3s4.16 9.3 9.28 9.3c5.36 0 8.91-3.77 8.91-9.07 0-.61-.07-1.08-.15-1.43z" />
+          </svg>
+          <span class="flex flex-col">
+            <span class="flex items-center gap-2">
+              <span class="font-serif text-[1.18rem] leading-none text-white">5,0</span>
+              <span class="flex gap-0.5 text-white" aria-hidden="true">
+                {Array.from({ length: 5 }).map(() => (
+                  <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="currentColor">
+                    <path d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z" />
+                  </svg>
+                ))}
+              </span>
+            </span>
+            <span class="mt-1.5 flex items-center gap-1 text-[0.72rem] font-medium uppercase tracking-[0.14em] text-white/65 group-hover:text-white">
+              Ver avaliações no Google
+              <Icon name="lucide:arrow-up-right" class="h-3.5 w-3.5" aria-hidden="true" />
+            </span>
+          </span>
+        </a>
       </div>
 
       <div class="mt-8 grid gap-px overflow-hidden border border-white/12 md:grid-cols-3" data-animate-group>
