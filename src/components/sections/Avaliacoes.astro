@@ -2,6 +2,7 @@
 import { Image } from "astro:assets";
 import { Icon } from "astro-icon/components";
 import ambienteConferencia from "../../assets/images/ambiente_conferencia_webp.webp";
+import ambienteCopa from "../../assets/images/ambiente_copa_webp.webp";
 import ambienteFachada from "../../assets/images/ambiente_fachada_webp.webp";
 import ambienteLounge from "../../assets/images/ambiente_lounge_webp.webp";
 import ambientePrivativo from "../../assets/images/ambiente_privativo_webp.webp";
@@ -24,19 +25,25 @@ const ambientes = [
     label: "Escritório Privativo",
     image: ambientePrivativo,
     size: "860 x 1320",
-    className: "md:col-span-5 aspect-[860/1320]",
+    className: "md:col-span-5 aspect-[860/1320] md:aspect-auto",
   },
   {
     label: "Sala de reunião completa",
     image: ambienteLounge,
     size: "1080 x 720",
-    className: "md:col-span-6 aspect-[1080/720]",
+    className: "md:col-span-5 aspect-[1080/720] md:aspect-auto",
   },
   {
     label: "Escritório climatizado",
     image: ambienteConferencia,
     size: "860 x 720",
-    className: "md:col-span-6 aspect-[860/720]",
+    className: "md:col-span-4 aspect-[860/720] md:aspect-auto",
+  },
+  {
+    label: "Copa self-service",
+    image: ambienteCopa,
+    size: "780 x 1080",
+    className: "md:col-span-3 aspect-[780/1080] md:aspect-[4/5]",
   },
 ];
 
