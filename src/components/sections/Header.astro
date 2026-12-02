@@ -44,6 +44,8 @@ const navItems = [
           rel="noopener noreferrer"
           class="hidden lg:inline-flex btn-dark px-4.5 py-2.5 text-[0.68rem]"
           aria-label="Fale pelo WhatsApp"
+          data-tracking="click-whatsapp-header"
+          data-section="header"
         >
           Fale pelo WhatsApp
         </a>
@@ -72,7 +74,7 @@ const navItems = [
           {item.label}
         </a>
       ))}
-      <a href={WA_URL} target="_blank" rel="noopener noreferrer" class="btn-dark mt-2 w-full justify-center">
+      <a href={WA_URL} target="_blank" rel="noopener noreferrer" class="btn-dark mt-2 w-full justify-center" data-tracking="click-whatsapp-menu-mobile" data-section="mobile-menu">
         Fale pelo WhatsApp
       </a>
     </nav>
