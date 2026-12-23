@@ -67,7 +67,7 @@ Faz um faq mais genérico usando o que temos de informação, só não inventa n
 
 ### Planos e Preços
 
-**Endereço Fiscal e Comercial:** R$ 119,90/mês
+**Endereço Fiscal e Comercial:** R$ 124,90/mês
 Incluso gestão de correspondência e 20% de desconto na reserva do espaço físico.
 
 
@@ -94,7 +94,7 @@ Incluso gestão de correspondência e 20% de desconto na reserva do espaço fís
 | Campo | Texto |
 |-------|-------|
 | titulo | Seu CNPJ com endereço de prestígio no Jardim Aquárius |
-| subtitulo | Registre ou transfira sua empresa por R$ 119,90 por mês. Documentação liberada no mesmo dia da assinatura, sem prazo de fidelidade e com gestão de correspondência inclusa. |
+| subtitulo | Registre ou transfira sua empresa por R$ 124,90 por mês. Documentação liberada no mesmo dia da assinatura, sem prazo de fidelidade e com gestão de correspondência inclusa. |
 | ctaTexto | Quero meu endereço fiscal agora |
 | ctaUrl | https://wa.me/5512982710971?text=Ol%C3%A1!%20Vi%20o%20site%20e%20quero%20saber%20mais. |
 | ctaSecundarioTexto | (12) 98271-0971 |
@@ -163,7 +163,7 @@ Incluso gestão de correspondência e 20% de desconto na reserva do espaço fís
 | titulo | Um endereço de prestígio por menos do que você imagina |
 | subtitulo | Sem taxa de adesão, sem prazo de fidelidade e com tudo que você precisa para manter seu CNPJ em ordem. |
 | plano_nome | Endereço Fiscal e Comercial |
-| plano_preo | R$ 119,90 |
+| plano_preo | R$ 124,90 |
 | plano_perodo | por mês |
 | plano_item_1 | Endereço comercial no Jardim Aquárius, São José dos Campos |
 | plano_item_2 | Documentação imediata para abertura ou transferência de CNPJ |
